@@ -1,0 +1,70 @@
+header {
+    background-color: thistle;
+    color: whitesmoke;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+footer {
+    background-color: #598392;
+}
+
+h2 {
+    color: olive
+}
+
+.centered {
+    text-align: center;
+}
+
+.intro {
+    max-width: 400px;
+    text-align: left;
+    background-color: teal;
+}
+
+.header-image {
+    border-radius: 10%
+}
+
+.heading-text {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#calendar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.month {
+    width: 250px;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+.month h3 {
+    text-align: center;
+    margin: 0 0 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    text-align: center;
+    padding: 4px;
+}
+
+th {
+    background: #eee;
+}
+
+td {
+    border: 1px solid #ddd;
+}
